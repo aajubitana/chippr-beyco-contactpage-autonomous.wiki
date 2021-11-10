@@ -34,6 +34,7 @@ Vervolgens heb ik dit meegenomen in het bouwen voor uiteindelijke versie van de 
 ![codesnippetcontactpagebeyco](https://github.com/aajubitana/chippr-beyco-contactpage-autonomous/blob/main/bijlage/codesnippetcontactpagebeyco.png)
 
 Dit is het uiteindelijke resultaat
+Live versie van de contactpagina van beyco : [Contactpagina Beyco](http://contactpaginabeyco.student.fdnd.nl/)
 
 ![finalcontactpagebeyco](https://github.com/aajubitana/chippr-beyco-contactpage-autonomous/blob/main/bijlage/contactpaginabeyco.png)
 
