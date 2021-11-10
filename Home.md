@@ -18,3 +18,7 @@ Ook begon ik eerst met wat schetsen om een beter beeld te krijgen wat ik in de c
 
 ![Schetscontactpaginabeyco](https://github.com/aajubitana/chippr-beyco-contactpage-autonomous/blob/main/Schetsen%20Sprint%202/contactpagina/Schetsbeyco2.jpg)
 
+# Bouwen en Integreren
+
+
+
