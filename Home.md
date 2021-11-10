@@ -47,7 +47,9 @@ kijken of de website ook gebruiksvriendelijk en toegankelijk genoeg was.
 ![htmlvalidatiecontactpaginabeycotweededeel](https://github.com/aajubitana/chippr-beyco-contactpage-autonomous/blob/main/Schetsen%20Sprint%202/contactpagina/htmlvalidatie2.png)
 
 Ik kwam achter dat de code niet helemaal was geschreven zoals het zou moeten en dat ik bepaalde attributen en elementen verkeerd gebruikte.
-De contactpagina is voor de rest wel mobielvriendelijk alhoewel de tekst in bepaalde mobiel schermformaten erg dicht aan het blok van de contactformulier komt zodat het elkaar bijna overlapt. Kleur en contrast van normale tekst grote was goed. 
+De contactpagina is voor de rest wel mobielvriendelijk alhoewel de tekst in bepaalde mobiel schermformaten erg dicht aan het blok van de contactformulier komt zodat het elkaar bijna overlapt. Kleur en contrast van normale tekst grote was goed moest aan de eis van contrast ratio 4.5:1. voldoen.
+
+![contrasttestcontactpaginabeyco](https://github.com/aajubitana/chippr-beyco-contactpage-autonomous/blob/main/bijlage/contrastratiotekstcontactpagina.png)
 
 
 
