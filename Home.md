@@ -7,7 +7,7 @@ Het was hierbij de bedoeling een contact pagina te maken voor Beyco. Opdrachtgev
 # Analyseren / Briefing en Debriefing 
 
 Doormiddel van een gesprek met de opdrachtgever konden we achterhalen waaraan de contactpagina moest voldoen.
-Uiteindelijk heeft de opdrachtgever onze briefing aangevuld en konden we aan de slag. Ook bij dit opdracht was het een individueel project.
+Uiteindelijk heeft de opdrachtgever onze briefing aangevuld en konden we aan de slag. De opdracht was een individueel project.
 Nog 4 medestudenten werkten individueel aan dit project.
 
 ![schetsbriefingcontactpaginabeyco](https://github.com/aajubitana/chippr-beyco-contactpage-autonomous/blob/main/Schetsen%20Sprint%202/contactpagina/Schetsbeyco1.jpg)
